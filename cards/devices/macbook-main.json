@@ -5253,9 +5253,7 @@
     }
   ],
   "toolDaily": {
-    "Codex": {
-      "undefined": 437.5702414
-    },
+    "Codex": {},
     "Gemini": {},
     "Copilot": {}
   },
