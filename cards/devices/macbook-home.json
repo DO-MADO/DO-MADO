@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook-home",
-  "updatedAt": "2026-11-29T06:45:18.079Z",
+  "updatedAt": "2026-11-29T10:00:19.359Z",
   "totals": {
-    "totalTokens": 23719217308,
-    "inputTokens": 811733496,
-    "outputTokens": 112374953,
-    "cacheCreationTokens": 9391128,
-    "cacheReadTokens": 22787503517,
-    "totalCost": 24032.404459100002
+    "totalTokens": 23921346800,
+    "inputTokens": 811734356,
+    "outputTokens": 112717287,
+    "cacheCreationTokens": 11337102,
+    "cacheReadTokens": 22987343841,
+    "totalCost": 24091.700281200003
   },
   "daily": [
     {
@@ -5243,12 +5243,12 @@
     },
     {
       "period": "2026-11-29",
-      "totalTokens": 385415632,
-      "inputTokens": 5248501,
-      "outputTokens": 1400514,
-      "cacheCreationTokens": 114999,
-      "cacheReadTokens": 378651618,
-      "totalCost": 201.38939514,
+      "totalTokens": 587545124,
+      "inputTokens": 5249361,
+      "outputTokens": 1742848,
+      "cacheCreationTokens": 2060973,
+      "cacheReadTokens": 578491942,
+      "totalCost": 260.68521724000004,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.2-astra",
@@ -5272,12 +5272,12 @@
         },
         {
           "modelName": "claude-sonnet-5-5",
-          "cost": 1.1783377999999998,
+          "cost": 4.2684925,
           "totalTokens": 0,
-          "inputTokens": 84,
-          "outputTokens": 20258,
-          "cacheCreationTokens": 114999,
-          "cacheReadTokens": 5155938,
+          "inputTokens": 90,
+          "outputTokens": 22387,
+          "cacheCreationTokens": 872820,
+          "cacheReadTokens": 5531625,
           "totalCost": 0
         },
         {
@@ -5288,6 +5288,16 @@
           "outputTokens": 21199,
           "cacheCreationTokens": 0,
           "cacheReadTokens": 2322944,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 56.20566740000005,
+          "totalTokens": 0,
+          "inputTokens": 854,
+          "outputTokens": 340205,
+          "cacheCreationTokens": 1188153,
+          "cacheReadTokens": 199464637,
           "totalCost": 0
         }
       ]
