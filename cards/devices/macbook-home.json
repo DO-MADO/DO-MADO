@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook-home",
-  "updatedAt": "2026-12-17T10:00:17.521Z",
+  "updatedAt": "2026-12-18T10:00:19.465Z",
   "totals": {
-    "totalTokens": 30033597054,
-    "inputTokens": 811781452,
-    "outputTokens": 134502348,
-    "cacheCreationTokens": 92419436,
-    "cacheReadTokens": 28996679604,
-    "totalCost": 26676.52270643
+    "totalTokens": 30577035494,
+    "inputTokens": 811986461,
+    "outputTokens": 136410825,
+    "cacheCreationTokens": 99883504,
+    "cacheReadTokens": 29530540490,
+    "totalCost": 26907.927470595
   },
   "daily": [
     {
@@ -5819,31 +5819,92 @@
     },
     {
       "period": "2026-12-17",
-      "totalTokens": 411085411,
-      "inputTokens": 3636,
-      "outputTokens": 1701440,
-      "cacheCreationTokens": 7456150,
-      "cacheReadTokens": 401924185,
-      "totalCost": 206.97654199999985,
+      "totalTokens": 703353673,
+      "inputTokens": 6004,
+      "outputTokens": 2624927,
+      "cacheCreationTokens": 10808446,
+      "cacheReadTokens": 689914296,
+      "totalCost": 319.36320219999965,
       "modelBreakdowns": [
         {
           "modelName": "claude-fable-5-2",
-          "cost": 108.89889500000004,
+          "cost": 142.87989619999993,
           "totalTokens": 0,
-          "inputTokens": 1414,
-          "outputTokens": 651952,
-          "cacheCreationTokens": 3376515,
-          "cacheReadTokens": 158864995,
+          "inputTokens": 1934,
+          "outputTokens": 832591,
+          "cacheCreationTokens": 4277887,
+          "cacheReadTokens": 220511641,
           "totalCost": 0
         },
         {
           "modelName": "claude-opus-5-5",
-          "cost": 98.07764699999991,
+          "cost": 176.4833059999999,
           "totalTokens": 0,
-          "inputTokens": 2222,
-          "outputTokens": 1049488,
-          "cacheCreationTokens": 4079635,
-          "cacheReadTokens": 243059190,
+          "inputTokens": 4070,
+          "outputTokens": 1792336,
+          "cacheCreationTokens": 6530559,
+          "cacheReadTokens": 469402655,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-18",
+      "totalTokens": 251170178,
+      "inputTokens": 202641,
+      "outputTokens": 984990,
+      "cacheCreationTokens": 4111772,
+      "cacheReadTokens": 245870775,
+      "totalCost": 119.01810396500004,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 65.51168260000006,
+          "totalTokens": 0,
+          "inputTokens": 1412,
+          "outputTokens": 665032,
+          "cacheCreationTokens": 2599041,
+          "cacheReadTokens": 157065333,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-fable-5-2",
+          "cost": 45.81843359999996,
+          "totalTokens": 0,
+          "inputTokens": 650,
+          "outputTokens": 253493,
+          "cacheCreationTokens": 1240952,
+          "cacheReadTokens": 79091408,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.3-astra",
+          "cost": 6.941138,
+          "totalTokens": 0,
+          "inputTokens": 200557,
+          "outputTokens": 46101,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 8731605,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 0.6638812999999998,
+          "totalTokens": 0,
+          "inputTokens": 16,
+          "outputTokens": 4662,
+          "cacheCreationTokens": 131990,
+          "cacheReadTokens": 892693,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "cost": 0.082968465,
+          "totalTokens": 0,
+          "inputTokens": 6,
+          "outputTokens": 15702,
+          "cacheCreationTokens": 139789,
+          "cacheReadTokens": 89736,
           "totalCost": 0
         }
       ]
@@ -5878,7 +5939,8 @@
       "2026-11-26": 36.727501000000004,
       "2026-11-27": 48.7932492,
       "2026-11-28": 126.4902024,
-      "2026-11-29": 200.21105734
+      "2026-11-29": 200.21105734,
+      "2026-12-18": 6.941138
     },
     "Gemini": {},
     "Copilot": {}
