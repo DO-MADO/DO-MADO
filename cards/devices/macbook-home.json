@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook-home",
-  "updatedAt": "2026-12-19T10:00:14.682Z",
+  "updatedAt": "2026-12-20T10:00:18.092Z",
   "totals": {
-    "totalTokens": 30814090868,
-    "inputTokens": 813386828,
-    "outputTokens": 137084579,
-    "cacheCreationTokens": 101487079,
-    "cacheReadTokens": 29763918168,
-    "totalCost": 27010.135351194996
+    "totalTokens": 31147450980,
+    "inputTokens": 814629581,
+    "outputTokens": 138076028,
+    "cacheCreationTokens": 104360369,
+    "cacheReadTokens": 30092170788,
+    "totalCost": 27141.456467595
   },
   "daily": [
     {
@@ -5911,31 +5911,31 @@
     },
     {
       "period": "2026-12-19",
-      "totalTokens": 90027718,
-      "inputTokens": 997760,
-      "outputTokens": 231140,
-      "cacheCreationTokens": 754069,
-      "cacheReadTokens": 88044749,
-      "totalCost": 47.7413378,
+      "totalTokens": 299184666,
+      "inputTokens": 1435485,
+      "outputTokens": 840586,
+      "cacheCreationTokens": 2664825,
+      "cacheReadTokens": 294243770,
+      "totalCost": 125.59803379999998,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.3-astra",
-          "cost": 33.012704400000004,
+          "cost": 47.79475199999999,
           "totalTokens": 0,
-          "inputTokens": 997400,
-          "outputTokens": 130297,
+          "inputTokens": 1433561,
+          "outputTokens": 179665,
           "cacheCreationTokens": 0,
-          "cacheReadTokens": 49554061,
+          "cacheReadTokens": 72849160,
           "totalCost": 0
         },
         {
           "modelName": "claude-opus-5-5",
-          "cost": 13.70827719999999,
+          "cost": 76.78292560000001,
           "totalTokens": 0,
-          "inputTokens": 336,
-          "outputTokens": 91311,
-          "cacheCreationTokens": 573206,
-          "cacheReadTokens": 36475326,
+          "inputTokens": 1900,
+          "outputTokens": 651389,
+          "cacheCreationTokens": 2483962,
+          "cacheReadTokens": 219379248,
           "totalCost": 0
         },
         {
@@ -5946,6 +5946,37 @@
           "outputTokens": 9532,
           "cacheCreationTokens": 180863,
           "cacheReadTokens": 2015362,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-20",
+      "totalTokens": 124203164,
+      "inputTokens": 805028,
+      "outputTokens": 382003,
+      "cacheCreationTokens": 962534,
+      "cacheReadTokens": 122053599,
+      "totalCost": 53.46442040000002,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 32.47790720000002,
+          "totalTokens": 0,
+          "inputTokens": 812,
+          "outputTokens": 285496,
+          "cacheCreationTokens": 962534,
+          "cacheReadTokens": 95322336,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.3-astra",
+          "cost": 20.9865132,
+          "totalTokens": 0,
+          "inputTokens": 804216,
+          "outputTokens": 96507,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 26731263,
           "totalCost": 0
         }
       ]
@@ -5982,7 +6013,8 @@
       "2026-11-28": 126.4902024,
       "2026-11-29": 200.21105734,
       "2026-12-18": 23.22354,
-      "2026-12-19": 33.012704400000004
+      "2026-12-19": 47.79475199999999,
+      "2026-12-20": 20.9865132
     },
     "Gemini": {},
     "Copilot": {}
