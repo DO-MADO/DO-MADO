@@ -1,0 +1,27 @@
+<svg width="450" height="126" viewBox="0 0 450 126" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ice" x1="98" y1="0" x2="190" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e4f6f0"/>
+      <stop offset="0.5" stop-color="#9dcfca"/>
+      <stop offset="1" stop-color="#6b95ac"/>
+    </linearGradient>
+  </defs>
+  <rect width="450" height="126" rx="18" fill="#060809"/>
+
+  <svg x="24" y="35" width="56" height="56" viewBox="0 0 100 100">
+    <rect x=".5" y=".5" width="99" height="99" rx="23" fill="#15181d" stroke="#262a31"/>
+    <g transform="scale(.1953125) translate(256 256) scale(1.08) translate(-256 -251)">
+      <path d="M256 65 C358.724 65 442 148.276 442 251 C442 353.724 358.724 437 256 437 C225.344 437 196.411 429.594 170.922 416.333 C167.306 414.439 163 414.267 158.867 415.989 L110.128 438.378 C94.111 445.439 80.333 435.967 84.122 421.844 C85.328 417.711 87.739 414.439 90.667 410.822 L114.433 376.033 C117.878 371.211 117.878 367.25 114.089 362.428 C86.706 330.05 70 291.472 70 251 C70 148.276 153.276 65 256 65Z" fill="#BC002D"/>
+      <path d="M195 162C205 164 210 171 207 180C197 224 196 273 204 317C206 328 199 336 189 337C179 338 172 332 170 322C161 271 162 221 173 174C175 164 184 160 195 162Z" fill="#f5f5f7"/>
+      <path d="M248 177C272 174 304 174 328 177C338 178 343 184 342 194C341 203 335 208 326 208C301 206 275 206 249 209C238 210 232 204 232 194C232 184 238 179 248 177Z" fill="#f5f5f7"/>
+      <path d="M239 255C246 251 254 253 259 259C264 266 263 272 258 278C254 283 257 289 265 293C280 299 303 300 325 296C337 294 344 300 345 310C346 320 340 327 330 329C297 334 264 332 242 323C222 315 214 304 215 286C215 272 222 259 239 255Z" fill="#f5f5f7"/>
+    </g>
+  </svg>
+
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+    <text x="98" y="44" font-size="21" font-weight="700" fill="#f5f5f7">NIHON · 일본 여행 회화 앱</text>
+    <text x="98" y="72" font-size="16.5" fill="#a1a1a6">웹과 iOS 앱을 직접 만들어 운영</text>
+    <text x="98" y="103" font-size="16" font-weight="800" fill="url(#ice)">App Store</text>
+    <text x="430" y="32" text-anchor="end" font-size="15" fill="#6e6e73">↗</text>
+  </g>
+</svg>

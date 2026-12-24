@@ -1,0 +1,25 @@
+<svg width="900" height="112" viewBox="0 0 900 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="112" rx="16" fill="#060809"/>
+
+  <svg x="36" y="32" width="48" height="48" viewBox="0 0 100 100">
+    <rect x=".5" y=".5" width="99" height="99" rx="23" fill="#15181d" stroke="#262a31"/>
+    <g transform="scale(2.040816)">
+      <path d="M33.5 16.5C33.5 11.5294 29.4706 7.5 24.5 7.5C19.5294 7.5 15.5 11.5294 15.5 16.5V32.5C15.5 37.4706 19.5294 41.5 24.5 41.5C29.4706 41.5 33.5 37.4706 33.5 32.5V16.5Z" fill="#2c313a"/>
+      <path d="M24.5 20.5C26.7091 20.5 28.5 18.7091 28.5 16.5C28.5 14.2909 26.7091 12.5 24.5 12.5C22.2909 12.5 20.5 14.2909 20.5 16.5C20.5 18.7091 22.2909 20.5 24.5 20.5Z" fill="#F04438"/>
+      <path d="M24.5 28.5C26.7091 28.5 28.5 26.7091 28.5 24.5C28.5 22.2909 26.7091 20.5 24.5 20.5C22.2909 20.5 20.5 22.2909 20.5 24.5C20.5 26.7091 22.2909 28.5 24.5 28.5Z" fill="#FF9500"/>
+      <path d="M24.5 36.5C26.7091 36.5 28.5 34.7091 28.5 32.5C28.5 30.2909 26.7091 28.5 24.5 28.5C22.2909 28.5 20.5 30.2909 20.5 32.5C20.5 34.7091 22.2909 36.5 24.5 36.5Z" fill="#12B76A"/>
+    </g>
+  </svg>
+
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+    <text x="104" y="48" font-size="17" font-weight="700" fill="#f5f5f7">피싱 신호등 · 의심 문자 확인</text>
+    <text x="104" y="76" font-size="13" fill="#86868b">KLUE RoBERTa 파인튜닝 → ONNX — 문자를 외부 AI 서버로 보내지 않고 브라우저에서 분석</text>
+
+    <g text-anchor="end">
+      <circle cx="782" cy="46" r="4" fill="#3fd07a"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="852" y="52" font-size="22" font-weight="800" fill="#f5f5f7">LIVE</text>
+      <text x="852" y="76" font-size="11.5" fill="#86868b">송금 전 확인 · 피해 대응 안내</text>
+    </g>
+    <text x="864" y="32" text-anchor="end" font-size="13" fill="#48484a">↗</text>
+  </g>
+</svg>

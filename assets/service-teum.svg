@@ -1,0 +1,20 @@
+<svg width="900" height="112" viewBox="0 0 900 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="112" rx="16" fill="#060809"/>
+
+  <svg x="36" y="32" width="48" height="48" viewBox="0 0 100 100">
+    <rect x=".5" y=".5" width="99" height="99" rx="23" fill="#15181d" stroke="#262a31"/>
+    <path transform="translate(16 16) scale(.68)" d="M28 2H29Q32 2 32 6V37Q32 43 36 47L38 49Q42 53 42 59V94Q42 98 38 98H27C10 98 2 90 2 73V27C2 10 10 2 28 2ZM46 2H72C90 2 98 10 98 28V72C98 90 90 98 72 98H56Q52 98 52 94V58Q52 48 47 43L46 42Q42 38 42 32V6Q42 2 46 2Z" fill="#1d65d1"/>
+  </svg>
+
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+    <text x="104" y="48" font-size="17" font-weight="700" fill="#f5f5f7">teum · GitHub 코드 보안 점검</text>
+    <text x="104" y="76" font-size="13" fill="#86868b">Next.js · Supabase · Vercel Sandbox · Semgrep — 격리된 환경에서 점검하고 근거 제시</text>
+
+    <g text-anchor="end">
+      <circle cx="782" cy="46" r="4" fill="#3fd07a"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="852" y="52" font-size="22" font-weight="800" fill="#f5f5f7">LIVE</text>
+      <text x="852" y="76" font-size="11.5" fill="#86868b">로그인 없이 샘플 체험</text>
+    </g>
+    <text x="864" y="32" text-anchor="end" font-size="13" fill="#48484a">↗</text>
+  </g>
+</svg>

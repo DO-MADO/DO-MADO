@@ -1,0 +1,21 @@
+<svg width="450" height="126" viewBox="0 0 450 126" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="450" height="126" rx="18" fill="#060809"/>
+
+  <svg x="24" y="35" width="56" height="56" viewBox="0 0 100 100">
+    <rect x=".5" y=".5" width="99" height="99" rx="23" fill="#15181d" stroke="#262a31"/>
+    <g transform="scale(2.040816)">
+      <path d="M33.5 16.5C33.5 11.5294 29.4706 7.5 24.5 7.5C19.5294 7.5 15.5 11.5294 15.5 16.5V32.5C15.5 37.4706 19.5294 41.5 24.5 41.5C29.4706 41.5 33.5 37.4706 33.5 32.5V16.5Z" fill="#2c313a"/>
+      <path d="M24.5 20.5C26.7091 20.5 28.5 18.7091 28.5 16.5C28.5 14.2909 26.7091 12.5 24.5 12.5C22.2909 12.5 20.5 14.2909 20.5 16.5C20.5 18.7091 22.2909 20.5 24.5 20.5Z" fill="#F04438"/>
+      <path d="M24.5 28.5C26.7091 28.5 28.5 26.7091 28.5 24.5C28.5 22.2909 26.7091 20.5 24.5 20.5C22.2909 20.5 20.5 22.2909 20.5 24.5C20.5 26.7091 22.2909 28.5 24.5 28.5Z" fill="#FF9500"/>
+      <path d="M24.5 36.5C26.7091 36.5 28.5 34.7091 28.5 32.5C28.5 30.2909 26.7091 28.5 24.5 28.5C22.2909 28.5 20.5 30.2909 20.5 32.5C20.5 34.7091 22.2909 36.5 24.5 36.5Z" fill="#12B76A"/>
+    </g>
+  </svg>
+
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif">
+    <text x="98" y="44" font-size="21" font-weight="700" fill="#f5f5f7">피싱 신호등 · 의심 문자 확인</text>
+    <text x="98" y="72" font-size="16.5" fill="#a1a1a6">의심 문자를 브라우저 안에서 분석</text>
+    <circle cx="102" cy="98" r="4" fill="#3fd07a"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <text x="114" y="103" font-size="16" font-weight="800" fill="#f5f5f7">LIVE</text>
+    <text x="430" y="32" text-anchor="end" font-size="15" fill="#6e6e73">↗</text>
+  </g>
+</svg>
