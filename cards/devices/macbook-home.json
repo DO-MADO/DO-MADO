@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "macbook-home",
-  "updatedAt": "2026-12-28T10:00:19.611Z",
+  "updatedAt": "2026-12-29T10:00:26.603Z",
   "totals": {
-    "totalTokens": 35166488845,
-    "inputTokens": 815906767,
-    "outputTokens": 170156441,
-    "cacheCreationTokens": 258553436,
-    "cacheReadTokens": 33923657987,
-    "totalCost": 29661.378990699995
+    "totalTokens": 36819980282,
+    "inputTokens": 815921175,
+    "outputTokens": 189099702,
+    "cacheCreationTokens": 381551763,
+    "cacheReadTokens": 35435193428,
+    "totalCost": 30973.733527915
   },
   "daily": [
     {
@@ -5217,11 +5217,11 @@
       "outputTokens": 743789,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 229486208,
-      "totalCost": 126.4902024,
+      "totalCost": 133.2395464,
       "modelBreakdowns": [
         {
           "modelName": "gpt-6.2-astra",
-          "cost": 111.3846288,
+          "cost": 117.4263424,
           "totalTokens": 0,
           "inputTokens": 2567411,
           "outputTokens": 545650,
@@ -5231,7 +5231,7 @@
         },
         {
           "modelName": "gpt-6.2-sol",
-          "cost": 15.105573600000001,
+          "cost": 15.813204,
           "totalTokens": 0,
           "inputTokens": 1278858,
           "outputTokens": 198139,
@@ -6220,21 +6220,21 @@
     },
     {
       "period": "2026-12-28",
-      "totalTokens": 669174226,
-      "inputTokens": 5456,
-      "outputTokens": 4859441,
-      "cacheCreationTokens": 21874870,
-      "cacheReadTokens": 642434459,
-      "totalCost": 398.092693675,
+      "totalTokens": 1090894691,
+      "inputTokens": 9300,
+      "outputTokens": 10181699,
+      "cacheCreationTokens": 52597004,
+      "cacheReadTokens": 1028106688,
+      "totalCost": 737.6507194899992,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-6",
-          "cost": 396.81059380000005,
+          "cost": 729.3422453999992,
           "totalTokens": 0,
-          "inputTokens": 5438,
-          "outputTokens": 4853571,
-          "cacheCreationTokens": 21594063,
-          "cacheReadTokens": 642057244,
+          "inputTokens": 9072,
+          "outputTokens": 10032214,
+          "cacheCreationTokens": 50120635,
+          "cacheReadTokens": 1015798372,
           "totalCost": 0
         },
         {
@@ -6249,22 +6249,43 @@
         },
         {
           "modelName": "claude-sonnet-5-6",
-          "cost": 0.5026401,
+          "cost": 7.470458300000002,
           "totalTokens": 0,
-          "inputTokens": 8,
-          "outputTokens": 4611,
-          "cacheCreationTokens": 178913,
-          "cacheReadTokens": 92316,
+          "inputTokens": 180,
+          "outputTokens": 116408,
+          "cacheCreationTokens": 2049612,
+          "cacheReadTokens": 11819883,
           "totalCost": 0
         },
         {
           "modelName": "claude-haiku-5-5",
-          "cost": 0.0020229749999999998,
+          "cost": 0.060578989999999985,
           "totalTokens": 0,
-          "inputTokens": 4,
-          "outputTokens": 638,
-          "cacheCreationTokens": 13285,
-          "cacheReadTokens": 4295,
+          "inputTokens": 42,
+          "outputTokens": 32456,
+          "cacheCreationTokens": 338148,
+          "cacheReadTokens": 207829,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-29",
+      "totalTokens": 1231770972,
+      "inputTokens": 10564,
+      "outputTokens": 13621003,
+      "cacheCreationTokens": 92276193,
+      "cacheReadTokens": 1125863212,
+      "totalCost": 966.0471674000012,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-6",
+          "cost": 966.0471674000012,
+          "totalTokens": 0,
+          "inputTokens": 10564,
+          "outputTokens": 13621003,
+          "cacheCreationTokens": 92276193,
+          "cacheReadTokens": 1125863212,
           "totalCost": 0
         }
       ]
@@ -6298,7 +6319,7 @@
       "2026-11-25": 62.90540299999999,
       "2026-11-26": 36.727501000000004,
       "2026-11-27": 48.7932492,
-      "2026-11-28": 126.4902024,
+      "2026-11-28": 133.2395464,
       "2026-11-29": 200.21105734,
       "2026-12-18": 23.22354,
       "2026-12-19": 47.794751999999995,
